@@ -1,0 +1,138 @@
+/* ファーストビュー */
+.first-view {
+  background-size: auto;
+  width: 1536px;
+  height: 1536px;
+  background-color: #f5f1e8;
+}
+  .first-view__title {
+    margin-left: 168px;
+    font-weight: bold;
+    color: #705c53;
+  }
+    .first-view__title--name {
+      padding-top: 225px;
+      font-family: 'Garamond', serif;
+      font-size: 96px;
+    }
+    .first-view__title--copy {
+      margin-top: 27px;
+      font-family: 'Shippori Mincho', serif;
+      font-size: 28px;
+    }
+    .first-view__english--line {
+      display: block;
+      margin-top: 54px;
+      margin-left: 860px;
+      width: 126px;
+      background: #705c53;
+      height: 2px;
+    }
+    .first-view__english--text {
+      margin-top: -12px;
+      margin-left: 1000px;
+      font-family: 'Garamond', serif;
+      font-weight: bold;
+      font-size: 28px;
+      color: #705c53;
+    }
+  .first-view__image {
+    margin-top: 27px;
+    margin-left: 168px;
+  }
+
+  /* 各セクションのタイトル */
+  .section__title {
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 0.25em;
+    color: #705c53;
+  }
+    .section__title--name {
+      padding-top: 225px;
+      font-family: 'Garamond', serif;
+      font-size: 72px;
+      letter-spacing: 0.25em;
+    }
+    .section__title--copy {
+      margin-top: 18px;
+      font-size: 24px;
+      font-family: 'Shippori Mincho', serif;
+    }
+
+/* もっと見るボタン */
+.viewmore__button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 180px auto 0;
+  width: 540px;
+  height: 120px;
+  border-radius: 60px;
+  background-color: #705c53;
+}
+  .viewmore__button--name {
+    text-align: center;
+    font-family: 'Shippori Mincho', serif;
+    font-weight: bold;
+    font-size: 24px;
+    color: #f5f1e8;
+  }
+
+/* コンセプト */
+.concept {
+  background-size: auto;
+  width: 1536px;
+  height: 1536px;
+  background-color: #d7c9bC;
+}
+  .concept__section{
+    height: 800px;
+  }
+    .concept__section--left {
+      margin-top: 60px;
+      margin-left: 93px;
+      margin-bottom: 140px;
+    }
+    .concept__section--center {
+      margin-top: -590px;
+      text-align: center;
+      font-family: 'Shippori Mincho', serif;
+      font-weight: bold;
+      font-size: 24px;
+      line-height: 2;
+      color: #705c53;
+    }
+    .concept__section--right {
+      margin-top: -314px;
+      margin-left: 1038px;
+    }
+
+/* メニュー */
+.menu {
+  background-size: auto;
+  width: 1536px;
+  height: 2304px;
+  background-color: #f5f1e8;
+}
+  .menu__section {
+    display: grid;
+    padding: 0 93px;
+    grid-template-columns: repeat(3,1fr);
+    gap: 90px 67.5px;
+    margin-top: 60px;
+  }
+    .menu__section--item{
+      display: block;
+      font-family: 'Shippori Mincho', serif;
+      font-weight: bold;
+      color: #705c53;            
+    }
+    .menu__section--name{
+      margin-top: 24px;
+      font-size: 24px;
+    }
+    .menu__section--price{
+      margin-top: 16px;
+      font-size: 20px;
+    }
